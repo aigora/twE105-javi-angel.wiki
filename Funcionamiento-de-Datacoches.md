@@ -1,6 +1,7 @@
 Datacoches es un programa unido a la franquicia de talleres que gestiona toda la información importante para la administración del negocio.
 
 Hemos desarrollado siete estructuras de datos que se almacenan en siete ficheros distintos, los cuales pueden accederse y manipularse al antojo del usuario.
+Las opciones que hemos implementado incluyen todo lo necesario para este tipo de negocios (Datos del cliente y su vehículo, fechas de las citas, los trabajos requeridos en cada coche, listado de precios de cada operación, administración y creación de cuentas de usuario...).
 
 La forma en la que hemos estructurado las cuentas de los usuarios hace que se pueda distinguir entre clientes corrientes y administradores, estos últimos siendo los empleados del taller, que accederán a un menú especial con más opciones que el de los clientes que permiten modificar y ver todos los datos almacenados en los ficheros.
 En el caso de la interfaz de usuario para los clientes, solo se permitirán hacer reservas y otras opciones más mundanas como crear usuarios.
