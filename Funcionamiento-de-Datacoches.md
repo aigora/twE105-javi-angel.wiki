@@ -18,7 +18,7 @@ Todos los ficheros siguen este prototipo de lectura y asignación de informació
 
 **FUNCIONES**
 
-Una vez iniciado el programa, el usuario es dirigido a la función de "int IniciarSesion(char *user);" , la cual, en base a si el usuario que inicia sesión es administrador o cliente, redirige a este a su respectivo menú. MenuEmpleado(user) en caso del administrador y MenuCliente(user) en el de cliente.
+Una vez iniciado el programa, el usuario es dirigido a la función de 'int IniciarSesion(char *user);' , la cual, en base a si el usuario que inicia sesión es administrador o cliente, redirige a este a su respectivo menú. 'MenuEmpleado(user)' en caso del administrador y 'MenuCliente(user)' en el de cliente.
 Dentro de estas dos funciones, hay anidadas otras funciones para cada uno de los procesos del programa, de modo que el código principal queda fácil de leer, dejando los procesos complicados aislados en sus respectivas funciones.
 Aquí un ejemplo del código de uno de los menús del programa.
                 
