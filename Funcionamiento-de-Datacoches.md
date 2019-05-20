@@ -67,3 +67,5 @@ Aquí puedes ver una demostración del funcionamiento del programa desde la pers
 
 
 Y aquí del menú de cliente:
+
+[Funcionamiento Cliente](https://www.youtube.com/watch?v=-4tzg4Jq_Qg&feature=youtu.be)
