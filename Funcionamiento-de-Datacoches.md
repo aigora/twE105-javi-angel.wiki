@@ -22,16 +22,16 @@ Una vez iniciado el programa, el usuario es dirigido a la función de 'int Inici
 Dentro de estas dos funciones, hay anidadas otras funciones para cada uno de los procesos del programa, de modo que el código principal queda fácil de leer, dejando los procesos complicados aislados en sus respectivas funciones.
 Aquí un ejemplo del código de uno de los menús del programa.
                 
-                case '1':
-                DatosVehiculo();
+                     case '1':
+                        DatosVehiculo();
 	    		break;
-	    	case '2':
+	    	    case '2':
 	    		ConsultarEstado(x, user);
-			    break;
-	    	case '3':
+			break;
+	    	    case '3':
 		    	AnadirOrden();
-			    break;
-    		case '4':
+			break;
+    		    case '4':
 	    		CrearEmpleado();
 		    	break;
 		    case '5':
